@@ -1,0 +1,107 @@
+{
+ "data": {
+  "order": {
+   "id": "200000000000006",
+   "displayId": "2000000-00000006",
+   "type": "GLASS",
+   "orderDate": "2026-07-13T12:00:00-08:00",
+   "priceDetails": {
+    "subTotal": {
+     "value": 56.1,
+     "displayValue": "$56.10"
+    },
+    "taxTotal": {
+     "value": 0,
+     "displayValue": "$0.00"
+    },
+    "grandTotal": {
+     "value": 56.1,
+     "displayValue": "$56.10"
+    },
+    "driverTip": {
+     "value": 2.8,
+     "displayValue": "$2.80"
+    },
+    "fees": [],
+    "discounts": [],
+    "refund": null
+   },
+   "paymentMethods": [
+    {
+     "paymentType": "CREDITCARD",
+     "title": "Card",
+     "description": "Ending in 0000",
+     "displayValues": null
+    }
+   ],
+   "groups_2101": [
+    {
+     "fulfillmentType": "SC_DELIVERY",
+     "categories": [
+      {
+       "type": "REGULAR",
+       "items": [
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000001",
+          "name": "Product 1",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 7.54,
+           "displayValue": "$7.54"
+          }
+         }
+        },
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000002",
+          "name": "Product 2",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 22.77,
+           "displayValue": "$22.77"
+          }
+         }
+        },
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000003",
+          "name": "Product 3",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 19.83,
+           "displayValue": "$19.83"
+          }
+         }
+        },
+        {
+         "quantity": 2,
+         "productInfo": {
+          "usItemId": "9000000004",
+          "name": "Product 4",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 5.96,
+           "displayValue": "$5.96"
+          }
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

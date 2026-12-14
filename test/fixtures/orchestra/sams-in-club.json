@@ -1,0 +1,78 @@
+{
+ "data": {
+  "order": {
+   "id": "200000000000005",
+   "displayId": "2000000-00000005",
+   "type": "IN_STORE",
+   "orderDate": "2026-04-11T12:00:00-07:00",
+   "priceDetails": {
+    "subTotal": {
+     "value": 3.96,
+     "displayValue": "$3.96"
+    },
+    "taxTotal": {
+     "value": 0.31,
+     "displayValue": "$0.31"
+    },
+    "grandTotal": {
+     "value": 4.27,
+     "displayValue": "$4.27"
+    },
+    "driverTip": null,
+    "fees": [],
+    "discounts": [],
+    "refund": null
+   },
+   "paymentMethods": [
+    {
+     "paymentType": "CREDITCARD",
+     "title": "Card",
+     "description": "Ending in 0000",
+     "displayValues": [
+      "$4.27"
+     ]
+    }
+   ],
+   "groups_2101": [
+    {
+     "fulfillmentType": "IN_STORE",
+     "categories": [
+      {
+       "type": "REGULAR",
+       "items": [
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "",
+          "name": "Product 1",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 1.32,
+           "displayValue": "$1.32"
+          }
+         }
+        },
+        {
+         "quantity": 2,
+         "productInfo": {
+          "usItemId": "",
+          "name": "Product 2",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 2.64,
+           "displayValue": "$2.64"
+          }
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

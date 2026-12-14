@@ -1,0 +1,278 @@
+{
+ "data": {
+  "order": {
+   "id": "200000000000007",
+   "displayId": "2000000-00000007",
+   "type": "GLASS",
+   "orderDate": "2026-04-20T12:00:00-07:00",
+   "priceDetails": {
+    "subTotal": {
+     "value": 132.68,
+     "displayValue": "$132.68"
+    },
+    "taxTotal": {
+     "value": 3.95,
+     "displayValue": "$3.95"
+    },
+    "grandTotal": {
+     "value": 129.63,
+     "displayValue": "$129.63"
+    },
+    "driverTip": {
+     "value": 7.12,
+     "displayValue": "$7.12"
+    },
+    "fees": [],
+    "discounts": [
+     {
+      "label": "Promotion",
+      "value": -7
+     }
+    ],
+    "refund": null
+   },
+   "paymentMethods": [
+    {
+     "paymentType": "CREDITCARD",
+     "title": "Card",
+     "description": "Ending in 0000",
+     "displayValues": [
+      "$136.75"
+     ]
+    }
+   ],
+   "groups_2101": [
+    {
+     "fulfillmentType": "SC_DELIVERY",
+     "categories": [
+      {
+       "type": "UNAVAILABLE",
+       "items": [
+        {
+         "quantity": 2,
+         "productInfo": {
+          "usItemId": "9000000020",
+          "name": "Product 1",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 16.66,
+           "displayValue": "$16.66"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "type": "REGULAR",
+       "items": [
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000021",
+          "name": "Product 2",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 23.98,
+           "displayValue": "$23.98"
+          }
+         }
+        },
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000022",
+          "name": "Product 3",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 20.98,
+           "displayValue": "$20.98"
+          }
+         }
+        },
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000023",
+          "name": "Product 4",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 12.98,
+           "displayValue": "$12.98"
+          }
+         }
+        },
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000024",
+          "name": "Product 5",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 1.97,
+           "displayValue": "$1.97"
+          }
+         }
+        },
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000025",
+          "name": "Product 6",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 3.96,
+           "displayValue": "$3.96"
+          }
+         }
+        },
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000026",
+          "name": "Product 7",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 5.98,
+           "displayValue": "$5.98"
+          }
+         }
+        },
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000027",
+          "name": "Product 8",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 7.27,
+           "displayValue": "$7.27"
+          }
+         }
+        },
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000028",
+          "name": "Product 9",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 10.74,
+           "displayValue": "$10.74"
+          }
+         }
+        },
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000006",
+          "name": "Product 10",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 11.76,
+           "displayValue": "$11.76"
+          }
+         }
+        },
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000029",
+          "name": "Product 11",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 4.72,
+           "displayValue": "$4.72"
+          }
+         }
+        },
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000012",
+          "name": "Product 12",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 2.97,
+           "displayValue": "$2.97"
+          }
+         }
+        },
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000030",
+          "name": "Product 13",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 3.96,
+           "displayValue": "$3.96"
+          }
+         }
+        },
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000031",
+          "name": "Product 14",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 5.97,
+           "displayValue": "$5.97"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "type": "RETURNED",
+       "items": [
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000032",
+          "name": "Product 15",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 8.44,
+           "displayValue": "$8.44"
+          }
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

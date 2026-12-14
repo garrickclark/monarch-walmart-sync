@@ -1,0 +1,26 @@
+{
+  "name": "monarch-walmart-sync",
+  "version": "0.1.0",
+  "description": "Itemizes Walmart and Sam's Club orders into Monarch: a Firefox extension exports orders, Claude Code applies them through the Monarch connector.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "build": "node tools/build.mjs",
+    "start": "web-ext run --source-dir dist",
+    "lint:ext": "web-ext lint --source-dir dist",
+    "plan": "node dist-cli/plan.mjs"
+  },
+  "devDependencies": {
+    "@types/firefox-webext-browser": "^143.0.1",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2",
+    "web-ext": "^10.10.0"
+  }
+}

@@ -1,0 +1,129 @@
+{
+ "_about": "Category IDs are Monarch IDs (GetCategories). departments = Walmart category path prefixes; products = your corrections by product id; keywordRules = 'item name contains', first match wins.",
+ "categoryMap": {
+  "departments": {
+   "0:976759": "<Groceries id>",
+   "0:1115193": "<Household id>",
+   "0:5440": "<Pets id>",
+   "0:976760": "<Personal Care id>",
+   "0:1005862": "<Personal Care id>",
+   "0:4044": "<Home id>",
+   "0:5438": "<Shopping id>",
+   "0:3944": "<Shopping id>",
+   "0:4171": "<Shopping id>",
+   "0:5427": "<Shopping id>"
+  },
+  "products": {},
+  "keywordRules": [
+   {
+    "contains": "paper towel",
+    "categoryId": "<Household id>"
+   },
+   {
+    "contains": "toilet paper",
+    "categoryId": "<Household id>"
+   },
+   {
+    "contains": "bath tissue",
+    "categoryId": "<Household id>"
+   },
+   {
+    "contains": "detergent",
+    "categoryId": "<Household id>"
+   },
+   {
+    "contains": "trash bag",
+    "categoryId": "<Household id>"
+   },
+   {
+    "contains": "dish soap",
+    "categoryId": "<Household id>"
+   },
+   {
+    "contains": "wipes",
+    "categoryId": "<Household id>"
+   },
+   {
+    "contains": "foil",
+    "categoryId": "<Household id>"
+   },
+   {
+    "contains": "plastic wrap",
+    "categoryId": "<Household id>"
+   },
+   {
+    "contains": "batteries",
+    "categoryId": "<Household id>"
+   },
+   {
+    "contains": "shampoo",
+    "categoryId": "<Personal Care id>"
+   },
+   {
+    "contains": "conditioner",
+    "categoryId": "<Personal Care id>"
+   },
+   {
+    "contains": "toothpaste",
+    "categoryId": "<Personal Care id>"
+   },
+   {
+    "contains": "deodorant",
+    "categoryId": "<Personal Care id>"
+   },
+   {
+    "contains": "razor",
+    "categoryId": "<Personal Care id>"
+   },
+   {
+    "contains": "vitamin",
+    "categoryId": "<Personal Care id>"
+   },
+   {
+    "contains": "lotion",
+    "categoryId": "<Personal Care id>"
+   },
+   {
+    "contains": "dog food",
+    "categoryId": "<Pets id>"
+   },
+   {
+    "contains": "dog treat",
+    "categoryId": "<Pets id>"
+   },
+   {
+    "contains": "cat food",
+    "categoryId": "<Pets id>"
+   },
+   {
+    "contains": "cat treat",
+    "categoryId": "<Pets id>"
+   },
+   {
+    "contains": "litter",
+    "categoryId": "<Pets id>"
+   },
+   {
+    "contains": "puppy",
+    "categoryId": "<Pets id>"
+   },
+   {
+    "contains": "kitten",
+    "categoryId": "<Pets id>"
+   },
+   {
+    "contains": "pet food",
+    "categoryId": "<Pets id>"
+   },
+   {
+    "contains": "flea",
+    "categoryId": "<Pets id>"
+   }
+  ],
+  "tipCategoryId": "<Groceries id>"
+ },
+ "tagIds": {
+  "walmart": "<Walmart Sync tag id>",
+  "samsclub": "<Sam's Sync tag id>"
+ }
+}

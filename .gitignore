@@ -1,0 +1,8 @@
+node_modules/
+dist/
+web-ext-artifacts/
+*.log
+captures/
+dist-cli/
+config/*
+!config/sync-config.example.json

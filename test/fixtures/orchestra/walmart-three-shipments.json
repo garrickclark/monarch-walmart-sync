@@ -1,0 +1,126 @@
+{
+ "data": {
+  "order": {
+   "id": "200000000000002",
+   "displayId": "2000000-00000002",
+   "type": "GLASS",
+   "orderDate": "2026-07-07T12:00:00-08:00",
+   "priceDetails": {
+    "subTotal": {
+     "value": 59.75,
+     "displayValue": "$59.75"
+    },
+    "taxTotal": {
+     "value": 4.63,
+     "displayValue": "$4.63"
+    },
+    "grandTotal": {
+     "value": 64.38,
+     "displayValue": "$64.38"
+    },
+    "driverTip": null,
+    "fees": [],
+    "discounts": [],
+    "refund": null
+   },
+   "paymentMethods": [
+    {
+     "paymentType": "CREDITCARD",
+     "title": "Card",
+     "description": "Ending in 0000",
+     "displayValues": [
+      "$64.38"
+     ]
+    }
+   ],
+   "groups_2101": [
+    {
+     "fulfillmentType": "FC_DELIVERY",
+     "categories": [
+      {
+       "type": "REGULAR",
+       "items": [
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000043",
+          "name": "Product 1",
+          "categoryPathId": "0:5438:133162:5358743:8406331"
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 19.99,
+           "displayValue": "$19.99"
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fulfillmentType": "SC_DELIVERY",
+     "categories": [
+      {
+       "type": "REGULAR",
+       "items": [
+        {
+         "quantity": 2,
+         "productInfo": {
+          "usItemId": "9000000044",
+          "name": "Product 2",
+          "categoryPathId": "0:1334134:9951143:7780827:5417191:4187035"
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 9.94,
+           "displayValue": "$9.94"
+          }
+         }
+        },
+        {
+         "quantity": 2,
+         "productInfo": {
+          "usItemId": "9000000045",
+          "name": "Product 3",
+          "categoryPathId": "0:1334134:9951143:7780827:5417191:4187035"
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 9.94,
+           "displayValue": "$9.94"
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "fulfillmentType": "SC_DELIVERY",
+     "categories": [
+      {
+       "type": "REGULAR",
+       "items": [
+        {
+         "quantity": 4,
+         "productInfo": {
+          "usItemId": "9000000044",
+          "name": "Product 4",
+          "categoryPathId": "0:1334134:9951143:7780827:5417191:4187035"
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 19.88,
+           "displayValue": "$19.88"
+          }
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

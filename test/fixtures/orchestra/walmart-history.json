@@ -1,0 +1,46 @@
+{
+ "data": {
+  "purchaseHistory": {
+   "orders": [
+    {
+     "id": "200000000000900",
+     "type": "GLASS",
+     "isInStore": false,
+     "orderDate": "2026-07-08T12:00:00-08:00",
+     "itemCount": 5
+    },
+    {
+     "id": "200000000000901",
+     "type": "GLASS",
+     "isInStore": false,
+     "orderDate": "2026-07-13T12:00:00-08:00",
+     "itemCount": 39
+    },
+    {
+     "id": "200000000000902",
+     "type": "GLASS",
+     "isInStore": false,
+     "orderDate": "2026-07-09T12:00:00-08:00",
+     "itemCount": 2
+    },
+    {
+     "id": "200000000000903",
+     "type": "GLASS",
+     "isInStore": false,
+     "orderDate": "2026-07-07T12:00:00-08:00",
+     "itemCount": 9
+    },
+    {
+     "id": "200000000000904",
+     "type": "GLASS",
+     "isInStore": false,
+     "orderDate": "2026-07-07T12:00:00-08:00",
+     "itemCount": 29
+    }
+   ],
+   "pageInfo": {
+    "nextPageCursor": "cursor-2"
+   }
+  }
+ }
+}

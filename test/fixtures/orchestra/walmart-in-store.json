@@ -1,0 +1,104 @@
+{
+ "data": {
+  "order": {
+   "id": "200000000000003",
+   "displayId": "2000000-00000003",
+   "type": "IN_STORE",
+   "orderDate": "2025-11-05T12:00:00.000-0700",
+   "priceDetails": {
+    "subTotal": {
+     "value": 100,
+     "displayValue": "$100.00"
+    },
+    "taxTotal": {
+     "value": 0,
+     "displayValue": "$0.00"
+    },
+    "grandTotal": {
+     "value": 100,
+     "displayValue": "$100.00"
+    },
+    "driverTip": null,
+    "fees": [],
+    "discounts": [],
+    "refund": null
+   },
+   "paymentMethods": [
+    {
+     "paymentType": "CREDITCARD",
+     "title": "Card",
+     "description": "Ending in 0000",
+     "displayValues": null
+    }
+   ],
+   "groups_2101": [
+    {
+     "fulfillmentType": "IN_STORE",
+     "categories": [
+      {
+       "type": "REGULAR",
+       "items": [
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000042",
+          "name": "Product 1",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 25,
+           "displayValue": "$25.00"
+          }
+         }
+        },
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000042",
+          "name": "Product 2",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 25,
+           "displayValue": "$25.00"
+          }
+         }
+        },
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000042",
+          "name": "Product 3",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 25,
+           "displayValue": "$25.00"
+          }
+         }
+        },
+        {
+         "quantity": 1,
+         "productInfo": {
+          "usItemId": "9000000042",
+          "name": "Product 4",
+          "categoryPathId": null
+         },
+         "priceInfo": {
+          "linePrice": {
+           "value": 25,
+           "displayValue": "$25.00"
+          }
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

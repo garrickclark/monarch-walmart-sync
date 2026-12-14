@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body { font: 13px system-ui, sans-serif; width: 300px; margin: 12px; color: #1d1d1f; }
+      h1 { font-size: 14px; margin: 0 0 10px; }
+      button { width: 100%; padding: 8px; font-weight: 600; cursor: pointer; }
+      .sites { display: flex; gap: 6px; margin-top: 6px; }
+      .sites button { font-weight: normal; }
+      label { display: flex; gap: 6px; align-items: center; margin: 8px 0; }
+      input[type="number"] { width: 60px; }
+      #status { margin-top: 10px; white-space: pre-wrap; }
+      .error { color: #b00020; }
+    </style>
+  </head>
+  <body>
+    <h1>Walmart &amp; Sam's Club → Monarch</h1>
+    <button data-export="all">Export orders now</button>
+    <div class="sites">
+      <button data-export="walmart">Walmart only</button>
+      <button data-export="samsclub">Sam's Club only</button>
+    </div>
+    <label>Look back <input id="days" type="number" min="1" max="730" /> days</label>
+    <label><input id="daily" type="checkbox" /> Export automatically once a day</label>
+    <div id="status"></div>
+    <p><button id="diag" style="font-weight: normal">Copy diagnostics</button></p>
+    <small>Diagnostics list request paths and header names only, never values, cookies or order details.</small>
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>
