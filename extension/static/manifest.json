@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Walmart & Sam's Club order export for Monarch",
   "description": "Exports your Walmart and Sam's Club orders to a file for itemizing in Monarch. Talks only to walmart.com and samsclub.com.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "browser_specific_settings": {
     "gecko": {
       "id": "walmart-itemizer@garrickclark.example",

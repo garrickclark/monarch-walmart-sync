@@ -4,6 +4,7 @@ import { EXPORT_VERSION, type OrderExport } from "../../src/plan";
 import { describeRequest, type RequestSummary } from "../../src/retailers/diagnose";
 import { learnFromRequest } from "../../src/retailers/learn";
 import { SignedOutError, withSignInRetry } from "../../src/retailers/sign-in-retry";
+import { downloadQuietly } from "./quiet-download";
 import { loadSettings, remember, RETAILERS, saveLastExport, siteConfig, type LastExport } from "./settings";
 
 const ALARM = "daily-export";
@@ -233,8 +234,11 @@ async function runExport(retailers: Retailer[]): Promise<LastExport> {
     const file = `monarch-walmart-sync/walmart-sync-${startedAt.slice(0, 10)}${only}.json`;
     const url = URL.createObjectURL(new Blob([JSON.stringify(exp, null, 1)], { type: "application/json" }));
     try {
-      await browser.downloads.download({ url, filename: file, saveAs: false, conflictAction: "overwrite" });
+      // Saved, then removed from Firefox's downloads list so the daily export stays out of the way.
+      await downloadQuietly(browser.downloads, { url, filename: file });
       last.file = file;
+    } catch (e) {
+      last.errors.push(`Saving the file: ${e instanceof Error ? e.message : String(e)}`);
     } finally {
       setTimeout(() => URL.revokeObjectURL(url), 60_000);
     }

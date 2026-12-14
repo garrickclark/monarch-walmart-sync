@@ -1,6 +1,6 @@
 {
   "name": "monarch-walmart-sync",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Itemizes Walmart and Sam's Club orders into Monarch: a Firefox extension exports orders, Claude Code applies them through the Monarch connector.",
   "license": "MIT",
   "private": true,
